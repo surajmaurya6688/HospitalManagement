@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+	<nav>
+	  Doctor Dashboard
+	  <button onclick="logout()">Logout</button>
+	</nav>
+
+	<div class="card">
+	  <h3>Add Treatment</h3>
+	  <input id="patientId" placeholder="Patient ID">
+	  <textarea id="desc" placeholder="Treatment Description"></textarea>
+	  <button onclick="addTreatment()">Save</button>
+	</div>
+<script src="js/api.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

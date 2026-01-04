@@ -1,0 +1,42 @@
+body {
+  font-family: Arial;
+  background: #f4f6f9;
+  background-color: rgb(0, 128, 128);
+}
+
+.login-box, .card {
+  width: 350px;
+  margin: 80px auto;
+  padding: 25px;
+  background: white;
+  box-shadow: 0 0 10px gray;
+}
+
+input, select, button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+button {
+  background: #2c7be5;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1a68d1;
+}
+
+nav {
+  background: #2c7be5;
+  margin-top: 0px;
+  padding: 10px;
+  color: white;
+}
+
+nav button {
+  width: auto;
+  margin-left: 10px;
+}

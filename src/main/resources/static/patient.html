@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+	<nav>
+	  Patient Dashboard
+	  <button onclick="logout()">Logout</button>
+	</nav>
+
+	<div class="card">
+	  <h3>Book Appointment</h3>
+	  <form id="appointmentForm">
+	      <input type="text" id="doctorId" />
+	      <input type="date" id="date" />
+	      <button type="submit">Book</button>
+	  </form>
+
+	</div>
+<script src="js/api.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
